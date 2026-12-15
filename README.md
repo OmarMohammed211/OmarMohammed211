@@ -12,6 +12,9 @@ A wellness storefront ("ELEVARE") with its own API. Angular 21 with standalone c
 ### [SortMe](https://github.com/OmarMohammed211/SortMe)
 A sorting visualiser in plain JavaScript: bubble, selection, insertion, merge and quick sort, with step, pause and speed controls and live comparison and write counters.
 
+### Learning platform (chemistryForDummies), [live site](https://learning-platform-xi-six.vercel.app)
+An e-learning site with a course catalogue, assignments and user accounts. Next.js App Router with a Prisma-backed API, deployed on Vercel. Code is private.
+
 ### [Creator Engine](https://github.com/Mina13323/creator-engine) (team project)
 AI venture-builder platform built with a team. I built the financial engine: its dashboard, its API routes and the n8n workflow behind it.
 
