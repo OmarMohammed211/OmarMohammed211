@@ -1,8 +1,84 @@
-# Omar Mohammed
+<div align="center">
 
-Full-stack web developer in Cairo, Egypt. I build web apps end to end: React/Next.js or Angular on the front, Node/NestJS and MongoDB or PostgreSQL behind.
+# Hi 👋, I'm Omar Mohammed
 
-I studied clinical pharmacy (Minia University, 2023) and moved into software; I finished ITI's full-stack diploma (MERN and generative-AI track) in July 2026.
+### Full-stack web developer from Cairo, Egypt. I build web apps end to end: React, Next.js or Angular on the front, Node.js, NestJS and MongoDB or PostgreSQL behind.
+
+</div>
+
+- 🔭 I'm building production web apps for clients: an e-commerce marketplace, a tourism booking site, and a learning platform
+- 🌱 I finished ITI's full-stack diploma (MERN and generative-AI track) in July 2026, and I'm going deeper into NestJS, database design and system design
+- 💬 Ask me about React, Next.js, Angular, Node.js, NestJS, REST APIs, JWT auth, MongoDB and PostgreSQL
+- 📫 How to reach me **omar.mohamed.develop@gmail.com**
+- ⚡ Background: clinical pharmacy graduate (Minia University, 2023) who moved into software
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=js" height="60" alt="javascript" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=react" height="60" alt="react" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=angular" height="60" alt="angular" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwind" />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=nodejs" height="60" alt="nodejs" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=express" height="60" alt="express" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=nestjs" height="60" alt="nestjs" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=go" height="60" alt="go" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=mongodb" height="60" alt="mongodb" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=postgres" height="60" alt="postgresql" />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=prisma" height="60" alt="prisma" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=supabase" height="60" alt="supabase" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=git" height="60" alt="git" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=github" height="60" alt="github" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=docker" height="60" alt="docker" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=postman" height="60" alt="postman" />
+<img width="10" />
+<img src="https://skillicons.dev/icons?i=vercel" height="60" alt="vercel" />
+
+<br/>
+
+**Payments:** Stripe · Paymob &nbsp;|&nbsp; **Auth:** JWT, role-based access &nbsp;|&nbsp; **Automation:** n8n &nbsp;|&nbsp; **CMS:** WordPress
+
+</div>
+
+<div align="center">
+
+<a href="https://linkedin.com/in/omarmohammed211" target="_blank">
+  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="linkedin" />
+</a>
+&nbsp;
+<a href="mailto:omar.mohamed.develop@gmail.com" target="_blank">
+  <img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="email" />
+</a>
+&nbsp;
+<a href="https://github.com/OmarMohammed211" target="_blank">
+  <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="github" />
+</a>
+
+</div>
+
+---
 
 ## Projects
 
@@ -28,14 +104,3 @@ Code is private, the sites are live:
 - **Bazary**: multi-tenant e-commerce marketplace for Egyptian sellers, [bazary-eg.com](https://bazary-eg.com) (team project)
 - **Brother Sharm Tour**: excursions and day-trip booking site, [brothersharmtour.com](https://brothersharmtour.com)
 - **SEO specialist portfolio**: Next.js site with GSAP animations and a Resend contact form, [mohamed-osama-seo.vercel.app](https://mohamed-osama-seo.vercel.app)
-
-## Stack
-
-- **Front end:** React, Next.js, Angular, TypeScript, Tailwind CSS
-- **Back end:** Node.js, NestJS, Express, REST APIs, JWT auth
-- **Data:** MongoDB, Mongoose, PostgreSQL
-- **Tools:** Git, Vercel, Supabase, Stripe, Paymob
-
-## Get in touch
-
-[LinkedIn](https://linkedin.com/in/omarmohammed211) · omar.mohamed.develop@gmail.com
